@@ -46,3 +46,5 @@ desktop.ini
 
 # Testing & coverage
 coverage/
+
+node_modules/
