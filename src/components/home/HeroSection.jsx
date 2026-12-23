@@ -15,7 +15,7 @@ export default function HeroSection() {
   const activeSport = HERO_SPORTS[activeIndex];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-[#0B132B] via-[#131E3A] to-[#1D4ED8] pt-28 pb-16 text-white speed-stripes lg:pt-32 lg:pb-20">
+    <section className="relative overflow-hidden bg-stadium-hero pt-28 pb-16 text-white lg:pt-32 lg:pb-20">
       <Container className="relative">
         <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">

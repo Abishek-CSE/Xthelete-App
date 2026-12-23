@@ -28,7 +28,7 @@ export default function MobileMenu({
         className="flex h-full w-full flex-col overflow-hidden text-white animate-fade-slide"
         style={{ backgroundColor: '#0B132B' }}
       >
-        <div className="flex items-center justify-between border-b border-white/10 px-5 py-4 speed-stripes">
+        <div className="flex items-center justify-between border-b border-white/10 bg-[#0B132B] px-5 py-4 speed-stripes">
           <Link to="/" onClick={onClose}>
             <BrandLogo dark />
           </Link>

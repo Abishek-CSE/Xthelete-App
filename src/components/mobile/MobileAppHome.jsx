@@ -67,7 +67,7 @@ export default function MobileAppHome({ onRegister, onSelectAthlete }) {
   return (
     <div className="min-h-screen bg-[#F1F5F9] pt-16 pb-24 lg:hidden">
       {/* Curved Midnight Navy App Header with Overlapping Hero Card */}
-      <div className="rounded-b-[2rem] bg-gradient-to-br from-[#0B132B] via-[#131E3A] to-[#1D4ED8] px-4 pb-16 pt-3 text-white speed-stripes">
+      <div className="rounded-b-[2rem] bg-stadium-hero px-4 pb-16 pt-3 text-white">
         <div className="flex items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-semibold text-[#FFB703]">
@@ -412,7 +412,7 @@ export default function MobileAppHome({ onRegister, onSelectAthlete }) {
       {/* Bold Athlete Profile Promo Banner */}
       {!user && (
         <div className="px-4 pt-6">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1D4ED8] to-[#0B132B] p-5 text-white shadow-editorial speed-stripes">
+          <div className="relative overflow-hidden rounded-3xl bg-stadium-cobalt p-5 text-white shadow-editorial">
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#FFB703]">
               23,000+ Verified Athletes
             </p>

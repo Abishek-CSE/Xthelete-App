@@ -17,7 +17,7 @@ export default function RankingsPreview({ onSelectAthlete }) {
     .slice(0, 5);
 
   return (
-    <section className="bg-gradient-to-br from-[#0B132B] via-[#131E3A] to-[#1D4ED8] py-20 text-white speed-stripes sm:py-28">
+    <section className="bg-stadium-hero py-20 text-white sm:py-28">
       <Container>
         <Reveal>
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">

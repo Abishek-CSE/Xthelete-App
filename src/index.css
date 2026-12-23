@@ -51,11 +51,50 @@
   .speed-stripes {
     background-image: repeating-linear-gradient(
       -55deg,
-      rgba(255, 255, 255, 0.04) 0px,
-      rgba(255, 255, 255, 0.04) 12px,
+      rgba(255, 255, 255, 0.05) 0px,
+      rgba(255, 255, 255, 0.05) 12px,
       transparent 12px,
       transparent 28px
     );
+  }
+
+  .bg-stadium-hero {
+    background-color: #0b132b;
+    background-image:
+      repeating-linear-gradient(
+        -55deg,
+        rgba(255, 255, 255, 0.04) 0px,
+        rgba(255, 255, 255, 0.04) 12px,
+        transparent 12px,
+        transparent 28px
+      ),
+      linear-gradient(135deg, #0b132b 0%, #131e3a 52%, #1d4ed8 100%);
+  }
+
+  .bg-stadium-cobalt {
+    background-color: #0b132b;
+    background-image:
+      repeating-linear-gradient(
+        -55deg,
+        rgba(255, 255, 255, 0.04) 0px,
+        rgba(255, 255, 255, 0.04) 12px,
+        transparent 12px,
+        transparent 28px
+      ),
+      linear-gradient(135deg, #1d4ed8 0%, #0b132b 100%);
+  }
+
+  .bg-stadium-crimson {
+    background-color: #e11d48;
+    background-image:
+      repeating-linear-gradient(
+        -55deg,
+        rgba(255, 255, 255, 0.06) 0px,
+        rgba(255, 255, 255, 0.06) 12px,
+        transparent 12px,
+        transparent 28px
+      ),
+      linear-gradient(90deg, #ff3b5c 0%, #e11d48 100%);
   }
 }
 

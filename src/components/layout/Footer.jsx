@@ -45,7 +45,7 @@ export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-ink text-chalk">
       {/* Bold Sports-Broadcast CTA Banner */}
-      <div className="bg-gradient-to-r from-[#FF3B5C] to-[#E11D48] text-white speed-stripes">
+      <div className="bg-stadium-crimson text-white">
         <Container className="py-10 sm:py-12">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
             <h2 className="font-serif text-4xl font-extrabold italic uppercase leading-none sm:text-5xl">
